@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js",
-    "serve_dev": "nodemon -e js,njk server.js"
+    "serve_dev": "nodemon -e js,njk server.js",
+    "seed": "node scripts/populate_db.js"
   },
   "repository": {
     "type": "git",
@@ -21,7 +22,9 @@
   "dependencies": {
     "express": "^4.18.2",
     "express-session": "^1.17.3",
-    "nunjucks": "^3.2.3"
+    "nunjucks": "^3.2.3",
+    "mongoose": "^8.0.3",
+    "deasync": "^0.1.28"
   },
   "devDependencies": {
     "nodemon": "^2.0.20"
